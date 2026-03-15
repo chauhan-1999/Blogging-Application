@@ -1,0 +1,7 @@
+app:
+  security:
+    jwt:
+      # The ':something' provides a default value if the env var is missing
+      secret: ${APP_SECURITY_JWT_SECRET:yourDefaultSecretKeyMustBeAtLeast32CharactersLong!!}
+      access-token-expiry-minutes: ${APP_SECURITY_JWT_ACCESS_EXP_MIN:15}
+      refresh-token-expiry-days: ${APP_SECURITY_JWT_REFRESH_EXP_DAYS:7}
